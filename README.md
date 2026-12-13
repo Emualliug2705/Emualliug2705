@@ -20,7 +20,7 @@ This is my personal playground: Kaggle, side projects and experiments.
 My professional work lives on **[@guillaume-byte](https://github.com/guillaume-byte)** for now, where I co-founded and build
 **[WeightsLab](https://github.com/GrayboxTech/weightslab)** at Graybx: an open-source platform to fix your training data
 while the model trains. Pause training, mine per-sample loss to surface mislabels, class imbalance and outliers, then curate
-image, video, text and LiDAR data, without restarting. Basically a TensorBoard v2.0.
+image, video, text and LiDAR data, without restarting. Basically a TensorBoard v2.0 for those who know.
 
 ▶ [Video presentation](https://www.youtube.com/watch?v=LY0PTN-z64Y) · 📦 [PyPI](https://pypi.org/project/weightslab/) · 📖 [Docs](https://grayboxtech.github.io/weightslab/latest/quickstart.html)
 
