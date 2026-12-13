@@ -17,7 +17,7 @@ This is my personal playground: Kaggle, side projects and experiments.
 
 ### 🧪 My work: WeightsLab
 
-My professional work lives on **[@guillaume-byte](https://github.com/guillaume-byte)**, where I co-founded and build
+My professional work lives on **[@guillaume-byte](https://github.com/guillaume-byte)** for now, where I co-founded and build
 **[WeightsLab](https://github.com/GrayboxTech/weightslab)** at Graybx: an open-source platform to fix your training data
 while the model trains. Pause training, mine per-sample loss to surface mislabels, class imbalance and outliers, then curate
 image, video, text and LiDAR data, without restarting. Basically a TensorBoard v2.0.
