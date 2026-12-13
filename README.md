@@ -41,7 +41,7 @@ PhD (Centrale Nantes, 2021 – 2024) on graph neural networks for explainable br
 
 ### 🔭 Coming soon
 
-♟️ Chess AI · 🃏 Poker AI (reinforcement learning)
+♟️ Chess AI · 🃏 Poker AI (basic search algo, deep learning, and reinforcement learning)
 
 ### 🛠️ Stack
 
