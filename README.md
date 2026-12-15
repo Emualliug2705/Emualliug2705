@@ -41,7 +41,7 @@ PhD (Centrale Nantes, 2021 – 2024) on graph neural networks for explainable br
 
 ### 💡 Interests
 
-- **AI:** explainable and understandable models, computer vision, world models, LLMs and agents
+- **AI:** explainable and understandable models, Bayesian modeling and uncertainty, computer vision, world models, LLMs and agents
 - **Game theory:** imperfect-information games, regret minimization (MCCFR), self-play
 - **Blockchain:** decentralized systems, smart contracts and crypto-economics
 - **And more:** Kaggle competitions, the latest tech and AI models, Taï-Jitsu and padel
