@@ -39,6 +39,13 @@ PhD (Centrale Nantes, 2021 – 2024) on graph neural networks for explainable br
 - *Unsupervised Multimodal Supervoxel Merging Towards Brain Tumor Segmentation*, BrainLes @ MICCAI 2021 · [paper](https://doi.org/10.1007/978-3-031-08999-2_7)
 - Thesis: [Graph Neural Representations of Mammographic Images for Explainable Breast Cancer Detection](https://theses.fr/2024ECDN0026)
 
+### 💡 Interests
+
+- **AI:** explainable and understandable models, computer vision, world models, LLMs and agents
+- **Game theory:** imperfect-information games, regret minimization (MCCFR), self-play
+- **Blockchain:** decentralized systems, smart contracts and crypto-economics
+- **And more:** Kaggle competitions, the latest tech and AI models, Taï-Jitsu and padel
+
 ### 🔭 Coming soon
 
 ♟️ Chess AI · 🃏 Poker AI (basic search algo, deep learning, and reinforcement learning)
